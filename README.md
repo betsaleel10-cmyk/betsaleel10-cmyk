@@ -29,7 +29,7 @@ deux fois supérieur à la moyenne ; Douala concentre une **anomalie d'annulatio
 le plus rentable. Livré avec dashboard Streamlit, rapport PDF et présentation pour la direction.
 `Python` `pandas` `Streamlit`
 
-### 🏥 [Santé Cameroun — Analyse de consultations](https://github.com/betsaleel10-cmyk/Projet-Sante-R)
+### 🏥 [Santé Cameroun — Analyse de consultations](https://github.com/betsaleel10-cmyk/Projet-Sante-R) · [▶ démo en ligne](https://lath.shinyapps.io/sante-cameroun-dashboard/)
 Pipeline R complet sur 10 300 consultations « sales » : doublons, formats de dates mélangés, régions mal orthographiées,
 valeurs aberrantes → **9 565 lignes fiables**. 10 questions métier, rapport de recommandations et dashboard Shiny interactif.
 `R` `tidyverse` `Shiny` `plotly`

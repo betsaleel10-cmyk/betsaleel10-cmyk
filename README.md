@@ -1,4 +1,4 @@
-# LATH Gnagne Anselme Boris — Data Analyst
+# Data Enthusiast
 
 📍 Abidjan, Côte d'Ivoire · ouvert au télétravail · ✉️ [betsaleel10@gmail.com](mailto:betsaleel10@gmail.com)
 

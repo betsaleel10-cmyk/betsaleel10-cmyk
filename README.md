@@ -1,5 +1,7 @@
 # Data Enthusiast
 
+**🌐 Portfolio : [betsaleel10-cmyk.github.io](https://betsaleel10-cmyk.github.io)** · projets, démos et contact direct
+
 📍 Abidjan, Côte d'Ivoire · ouvert au télétravail · ✉️ [betsaleel10@gmail.com](mailto:betsaleel10@gmail.com)
 
 Je transforme des données brutes en **décisions** : nettoyage et modélisation, analyse en SQL, Python ou R,

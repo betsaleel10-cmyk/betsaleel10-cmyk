@@ -8,6 +8,8 @@ le commerce, la santé publique, les ressources humaines et l'industrie minière
 
 **SQL** · **Power BI** (DAX, Power Query) · **Python** (pandas, Jupyter, Streamlit) · **R** (tidyverse, Shiny) · **Excel** · **Git**
 
+> 🤖 J'utilise des assistants IA (Claude) dans mon travail pour accélérer le code, la mise en forme et la documentation. Les questions business, les choix d'analyse, la vérification des résultats et les recommandations sont les miens.
+
 ---
 
 ## ⭐ Projets phares

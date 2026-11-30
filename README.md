@@ -42,6 +42,7 @@ valeurs aberrantes → **9 565 lignes fiables**. 10 questions métier, rapport d
 |---|---|---|
 | [Analyse RH — DataLendo](https://github.com/betsaleel10-cmyk/datalendo-rh-sql) | Turnover, performance et rétention de 1 500 employés : 15 requêtes SQL, hypothèses méthodologiques documentées, segmentation par `NTILE` | SQL |
 | [AfriMines — Opérations minières](https://github.com/betsaleel10-cmyk/afrimines-mining-python) · [▶ démo](https://afriminespython.streamlit.app/) | 10 100 expéditions sur 8 sites : le cuivre porte plus de 85 % du profit, le transport par camion est le premier levier d'amélioration (coût, CO₂, incidents) | Python, Streamlit |
+| [Suivi HSE sous-traitants — TelcoCI](https://github.com/betsaleel10-cmyk/telcoci-hse-excel) · [▶ bilan](https://betsaleel10-cmyk.github.io/telcoci-hse-excel/dashboard-analyse.html) | Cas réel anonymisé : audit d'un classeur Excel (13 non-conformités, 3 erreurs de formule corrigées), tableaux de bord sécurité routière et travail en hauteur pour 10 sous-traitants, recommandations priorisées | Excel |
 
 ---
 

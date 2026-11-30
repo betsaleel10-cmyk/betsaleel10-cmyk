@@ -23,7 +23,7 @@ utilisation de la capacité de broyage. Constat clé : le coût de la fève a pl
 n'a reculé que modérément, signe d'une bonne maîtrise des coûts.
 `SQL` `SQLite` `Python`
 
-### 🛒 [AfriMarket — Analyse e-commerce](https://github.com/betsaleel10-cmyk/Projet-analyse-commerciale)
+### 🛒 [AfriMarket — Analyse e-commerce](https://github.com/betsaleel10-cmyk/Projet-analyse-commerciale) · [▶ démo en ligne](https://projet-analyse-commerciale.streamlit.app/)
 Audit et nettoyage de 10 100 commandes, puis analyse stratégique. L'électronique fait **73 % du CA** mais a un taux de retour
 deux fois supérieur à la moyenne ; Douala concentre une **anomalie d'annulation (12,9 %)** ; l'e-mail est le canal marketing
 le plus rentable. Livré avec dashboard Streamlit, rapport PDF et présentation pour la direction.
@@ -41,7 +41,7 @@ valeurs aberrantes → **9 565 lignes fiables**. 10 questions métier, rapport d
 | Projet | Ce qu'il montre | Outils |
 |---|---|---|
 | [Analyse RH — DataLendo](https://github.com/betsaleel10-cmyk/Data_RH) | Turnover, performance et rétention de 1 500 employés : 15 requêtes SQL, hypothèses méthodologiques documentées, segmentation par `NTILE` | SQL |
-| [AfriMines — Opérations minières](https://github.com/betsaleel10-cmyk/Analyse-Mines-Python-) | 10 100 expéditions sur 8 sites : le cuivre porte plus de 85 % du profit, le transport par camion est le premier levier d'amélioration (coût, CO₂, incidents) | Python, Streamlit |
+| [AfriMines — Opérations minières](https://github.com/betsaleel10-cmyk/Analyse-Mines-Python-) · [▶ démo](https://afriminespython.streamlit.app/) | 10 100 expéditions sur 8 sites : le cuivre porte plus de 85 % du profit, le transport par camion est le premier levier d'amélioration (coût, CO₂, incidents) | Python, Streamlit |
 
 ---
 

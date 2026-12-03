@@ -1,4 +1,4 @@
-# Data Enthusiast
+# Technico-Commercial & Passionné de données
 
 **🌐 Portfolio : [betsaleel10-cmyk.github.io](https://betsaleel10-cmyk.github.io)** · projets, démos et contact direct
 

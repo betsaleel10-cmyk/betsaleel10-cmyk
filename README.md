@@ -1,4 +1,4 @@
-# Technico-Commercial & Passionné de données
+# Développement commercial B2B · Solutions IT & Data
 
 **🌐 Portfolio : [betsaleel10-cmyk.github.io](https://betsaleel10-cmyk.github.io)** · projets, démos et contact direct
 
